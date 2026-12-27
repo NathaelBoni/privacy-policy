@@ -1,20 +1,24 @@
 # Privacy Policy — Tile Game Scorekeeper
 
-**Last updated:** December 27, 2026
+**Last updated:** [Month Day, Year]
 
-**Last Bit Tech** built the **Tile Game Scorekeeper** app as a free utility application. This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decides to use our Service.
+**Last Bit Tech** built the **Tile Game Scorekeeper** app as an ad-supported application. This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decides to use our Service.
 
 ## Information Collection and Use
-**Tile Game Scorekeeper** is designed to function completely offline on your device. We **do not collect, store, transmit, or share** any personally identifiable information, usage analytics, or device data. All game scores and settings are saved locally on your device.
+**Last Bit Tech** does not directly collect, store, or maintain any personally identifiable information on its own servers. All game scores and app preferences remain stored locally on your device.
+
+However, the app uses third-party services (specifically **Google AdMob**) that may collect information used to identify your device in order to serve advertisements, prevent fraud, and measure ad performance. This data may include Device IDs (such as the Android Advertising ID), IP address, and basic app interaction data.
 
 ## Third-Party Services
-The current version of this application does not integrate any third-party advertising networks, analytics tools, or external SDKs that collect user data.
+Link to the privacy policy of third-party service providers used by the app:
+* [Google Privacy & Terms](https://google.com)
+* [Google AdMob](https://google.com)
 
 ## Children’s Privacy
-Our application does not collect personal information from anyone, including children under the age of 13.
+We configure our advertising partners to serve only general-audience (family-safe) advertisements appropriate for all ages. We do not knowingly collect personally identifiable information from children under 13.
 
 ## Changes to This Privacy Policy
-We may update our Privacy Policy from time to time (for example, if new features such as advertisements are introduced in future updates). Thus, you are advised to review this page periodically for any changes. Changes are effective immediately after they are posted on this page.
+We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
 
 ## Contact Us
 If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: **contato@nathael.dev**.
@@ -23,21 +27,25 @@ If you have any questions or suggestions about our Privacy Policy, do not hesita
 
 # Política de Privacidade — Tile Game Scorekeeper
 
-**Última atualização:** 27 de dezembro de 2026
+**Última atualização:** [Dia de Mês de Ano]
 
-A **Last Bit Tech** desenvolveu o aplicativo **Tile Game Scorekeeper** como um aplicativo utilitário gratuito. Esta página tem como objetivo informar os usuários sobre nossas políticas referentes à coleta, uso e divulgação de Informações Pessoais caso decidam utilizar nosso Serviço.
+A **Last Bit Tech** desenvolveu o aplicativo **Tile Game Scorekeeper** como um aplicativo gratuito suportado por anúncios. Esta página tem como objetivo informar os usuários sobre nossas políticas referentes à coleta, uso e divulgação de Informações Pessoais caso decidam utilizar nosso Serviço.
 
 ## Coleta e Uso de Informações
-O **Tile Game Scorekeeper** foi projetado para funcionar de forma totalmente offline no seu dispositivo. Nós **não coletamos, armazenamos, transmitimos ou compartilhamos** quaisquer informações de identificação pessoal, métricas de uso ou dados do dispositivo. Todas as pontuações e configurações de partidas são salvas apenas localmente no seu aparelho.
+A **Last Bit Tech** não coleta, armazena ou mantém diretamente quaisquer informações de identificação pessoal em servidores próprios. Todas as pontuações de partidas e preferências do aplicativo permanecem salvas localmente no seu dispositivo.
+
+No entanto, o aplicativo utiliza serviços de terceiros (especificamente o **Google AdMob**) que podem coletar informações usadas para identificar o seu dispositivo com o objetivo de exibir anúncios, prevenir fraudes e medir o desempenho da publicidade. Esses dados podem incluir IDs de dispositivo (como o ID de publicidade do Android), endereço IP e dados básicos de interação com o aplicativo.
 
 ## Serviços de Terceiros
-A versão atual deste aplicativo não integra redes de anúncios de terceiros, ferramentas de análise (analytics) ou SDKs externos que coletem dados dos usuários.
+Links para as políticas de privacidade dos provedores de serviços terceirizados utilizados pelo aplicativo:
+* [Privacidade e Termos do Google](https://google.com)
+* [Google AdMob](https://google.com)
 
 ## Privacidade de Crianças
-Nosso aplicativo não coleta informações pessoais de ninguém, incluindo crianças menores de 13 anos.
+Configuramos nossos parceiros de publicidade para exibir apenas anúncios de classificação livre (adequados para todas as idades). Não coletamos intencionalmente informações de identificação pessoal de crianças menores de 13 anos.
 
 ## Alterações nesta Política de Privacidade
-Podemos atualizar nossa Política de Privacidade periodicamente (por exemplo, caso novos recursos, como anúncios, sejam adicionados em atualizações futuras). Assim, recomendamos que você revise esta página regularmente. As alterações entram em vigor imediatamente após serem publicadas aqui.
+Podemos atualizar nossa Política de Privacidade periodicamente. Recomendamos que você revise esta página regularmente para verificar eventuais mudanças. As alterações entram em vigor imediatamente após serem publicadas aqui.
 
 ## Contato
 Se você tiver dúvidas ou sugestões sobre nossa Política de Privacidade, entre em contato conosco pelo e-mail: **contato@nathael.dev**.
