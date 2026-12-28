@@ -8,7 +8,7 @@ Independent mobile software and utility applications.
 
 ### Tile Game Scorekeeper
 A simple, offline score-tracking utility for tabletop and tile-based board games.
-* [Privacy Policy](/legal/tilegamescorekeeper/)
+* [Privacy Policy](/legal/tile-game-scorekeeper/)
 
 *(More apps coming soon)*
 
