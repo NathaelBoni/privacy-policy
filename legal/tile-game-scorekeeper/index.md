@@ -1,3 +1,7 @@
+---
+title: Last Bit Tech
+---
+
 # Privacy Policy — Tile Game Scorekeeper
 
 **Last updated:** December 27, 2026
